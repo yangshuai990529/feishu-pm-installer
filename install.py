@@ -116,6 +116,8 @@ if __name__=='__main__':
     try:
         result=run(action)
         print(result)
+        if action in ('install','download','update'):
+            print('如需继续配置，请让当前 AI 读取',DEST/'SKILL.md','并按“从安装链接继续配置”执行。')
     except Exception as e:
         result='失败 '+type(e).__name__+' '+str(e)[:240]
         raise
