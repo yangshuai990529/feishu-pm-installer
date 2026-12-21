@@ -1,0 +1,6 @@
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/install.py
+!/access.enc
